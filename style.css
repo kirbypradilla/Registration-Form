@@ -1,0 +1,104 @@
+:root {
+  --main-color: #4aa3f0; 
+  --bg-color: #f0f6fc; 
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: var(--bg-color);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  height: 100vh;
+  padding-right: 60px; 
+}
+
+.container {
+  width: 380px;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.6s ease-in-out;
+  border: 1px solid #e6e6e6;
+}
+
+h2 {
+  text-align: left;
+  color: var(--main-color);
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 700;
+  border-left: 4px solid var(--main-color);
+  padding-left: 10px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  color: #444;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 11px;
+  margin-top: 6px;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: #f9fbfd;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: var(--main-color);
+  background-color: #ffffff;
+  box-shadow: 0 0 6px rgba(74, 163, 240, 0.4);
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 25px;
+  background: var(--main-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #2f81d3;
+  transform: translateY(-2px);
+}
+
+#error-message {
+  color: #d9534f;
+  margin-top: 15px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* Smooth fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
